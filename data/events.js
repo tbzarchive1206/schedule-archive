@@ -3670,5 +3670,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "러브 와이파이 궁 프리미어 무대인사"
     },
     "link": "https://x.com/studio_dhl/status/2125816824704950601"
+  },
+  {
+    "id": "2026-12-06-wifi-love-in-the-palace-premiere-stage-greeting",
+    "title": {
+      "en": "\"WiFi Love in the Palace\" Premiere Stage Greeting",
+      "ko": "러브 와이파이 궁 프리미어 무대인사"
+    },
+    "date": "2026-12-06",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "younghoon"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2026-12-06-wifi-love-in-the-palace-premiere-stage-greeting.jpg",
+    "location": "CGV",
+    "description": {
+      "en": "\"WiFi Love in the Palace\" Premiere Stage Greeting",
+      "ko": "러브 와이파이 궁 프리미어 무대인사"
+    },
+    "link": "https://x.com/studio_dhl/status/2125816824704950601"
   }
 ];
