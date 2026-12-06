@@ -3624,5 +3624,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "Writing\n\n\n\n\n\n2027 선우 팬미팅 인 마카오 <UNDEFINED> – 공식 안내\n\nUNDEFINED, 우리의 항해가 다시 한번 시작됩니다 🌊\n\n정해진 틀에서 벗어나, 정답은 없는 우리만의 특별한 이야기를 써 내려가세요.\n\n마카오에서 선우와 함께 새롭고 설레는 여정을 시작해 보세요. 🌊\n\n📅 일시: 2027년 1월 16일 (토요일)\n📍 장소: 브로드웨이 시어터, 브로드웨이 마카오\n🧷 주최: maier_starfield\n\n정해진 틀을 깨고, 정답이 없는 특별한 만남에 함께해 주세요. 1월 16일 마카오에서 만나요 ❤️\n\n• 행사 및 티켓 관련 자세한 사항은 추후 공지를 통해 안내해 드릴 예정입니다.\n\n• 본 행사의 최종 해석 및 변경 권한은 주최 측에 있습니다."
     },
     "link": "https://www.instagram.com/p/Dgl6JAvRGi6/"
+  },
+  {
+    "id": "2026-12-06-the-boyz-9th-debut-anniversary-youtube-live",
+    "title": {
+      "en": "THE BOYZ 9th Debut Anniversary YOUTUBE LIVE",
+      "ko": "THE BOYZ 9th Debut Anniversary YOUTUBE LIVE"
+    },
+    "date": "2026-12-06",
+    "time": "21:00",
+    "endTime": "",
+    "members": [
+      "the-boyz"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2026-12-06-the-boyz-9th-debut-anniversary-youtube-live.jpg",
+    "location": "THE BOYZ Youtube",
+    "description": {
+      "en": "더비! 우리 함께한 9주년을 축하해요 🎉\n유튜브 라이브에서 만나요 💕",
+      "ko": "더비! 우리 함께한 9주년을 축하해요 🎉\n유튜브 라이브에서 만나요 💕"
+    },
+    "link": "https://x.com/officl_theboyz/status/2129410517475451231"
   }
 ];
