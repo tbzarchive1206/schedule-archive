@@ -3601,5 +3601,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "영화 '러브 와이파이 궁' 언론시사회가 24일 오후 서울 용산구 CGV 아이파크몰점에서 열렸다.\n\n이날 언론시사회에 참여한 더보이즈 영훈, 우주소녀 이루다가 질문에 답하고 있다."
     },
     "link": "https://www.youtube.com/watch?v=fPI01FX0vzc"
+  },
+  {
+    "id": "2027-12-16-2027-sunwoo-fanmeeting-in-macau-undefined",
+    "title": {
+      "en": "2027 SUNWOO FANMEETING IN MACAU <UNDEFINED>",
+      "ko": "2027 선우 팬미팅 인 마카오 <UNDEFINED>"
+    },
+    "date": "2027-12-16",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "sunwoo"
+    ],
+    "types": [
+      "fanmeeting"
+    ],
+    "thumbnail": "assets/events/2027-12-16-2027-sunwoo-fanmeeting-in-macau-undefined.jpg",
+    "location": "Broadway Theatre, Broadway Macau",
+    "description": {
+      "en": "2027 SUNWOO FANMEETING IN MACAU <UNDEFINED> – OFFICIAL ANNOUNCEMENT\nUNDEFINED, our voyage sets sail once again 🌊\nBreak free from fixed frames, and write our one-of-a-kind story with no standard answers.\nEmbark on a brand-new, heart-fluttering journey with Sunwoo in Macau. 🌊\n📅 Date: Saturday, January 16, 2027\n📍 Venue: Broadway Theatre, Broadway Macau\n🧷 Organizer: maier_starfield\n\nBreak the mold and join us for this gathering with no fixed answers — see you in Macau on January 16 ❤️\n\n• Stay tuned for further event and ticketing announcements.\n\n• The organizer reserves the right of final interpretation and adjustment of the event.",
+      "ko": "Writing\n\n\n\n\n\n2027 선우 팬미팅 인 마카오 <UNDEFINED> – 공식 안내\n\nUNDEFINED, 우리의 항해가 다시 한번 시작됩니다 🌊\n\n정해진 틀에서 벗어나, 정답은 없는 우리만의 특별한 이야기를 써 내려가세요.\n\n마카오에서 선우와 함께 새롭고 설레는 여정을 시작해 보세요. 🌊\n\n📅 일시: 2027년 1월 16일 (토요일)\n📍 장소: 브로드웨이 시어터, 브로드웨이 마카오\n🧷 주최: maier_starfield\n\n정해진 틀을 깨고, 정답이 없는 특별한 만남에 함께해 주세요. 1월 16일 마카오에서 만나요 ❤️\n\n• 행사 및 티켓 관련 자세한 사항은 추후 공지를 통해 안내해 드릴 예정입니다.\n\n• 본 행사의 최종 해석 및 변경 권한은 주최 측에 있습니다."
+    },
+    "link": "https://www.instagram.com/p/Dgl6JAvRGi6/"
   }
 ];
