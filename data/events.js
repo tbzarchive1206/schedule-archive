@@ -3647,5 +3647,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "더비! 우리 함께한 9주년을 축하해요 🎉\n유튜브 라이브에서 만나요 💕"
     },
     "link": "https://x.com/officl_theboyz/status/2129410517475451231"
+  },
+  {
+    "id": "2026-12-05-wifi-love-in-the-palace-premiere-stage-greeting",
+    "title": {
+      "en": "\"WiFi Love in the Palace\" Premiere Stage Greeting",
+      "ko": "러브 와이파이 궁 프리미어 무대인사"
+    },
+    "date": "2026-12-05",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "younghoon"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2026-12-05-wifi-love-in-the-palace-premiere-stage-greeting.jpg",
+    "location": "CGV",
+    "description": {
+      "en": "\"WiFi Love in the Palace\" Premiere Stage Greeting",
+      "ko": "러브 와이파이 궁 프리미어 무대인사"
+    },
+    "link": "https://x.com/studio_dhl/status/2125816824704950601"
   }
 ];
