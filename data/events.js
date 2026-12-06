@@ -3608,7 +3608,7 @@ window.SCHEDULE_EVENTS=[
       "en": "2027 SUNWOO FANMEETING IN MACAU <UNDEFINED>",
       "ko": "2027 선우 팬미팅 인 마카오 <UNDEFINED>"
     },
-    "date": "2027-12-16",
+    "date": "2027-01-16",
     "time": "",
     "endTime": "",
     "members": [
