@@ -3762,5 +3762,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "[🎥] 얘들아 일단 진정해봐 (feat. 동준, 영훈, 루다)"
     },
     "link": "https://www.youtube.com/watch?v=XhsXX2UGoIk"
+  },
+  {
+    "id": "2026-12-09-everyone-in-this-village-is-huening-kai-s-friend",
+    "title": {
+      "en": "[🎥]  Everyone in This Village Is Huening Kai’s Friend | Even Huening Kai’s Friends Are Splashing Around 🌊 Special Episode EP.1",
+      "ko": "[🎥]  이 마을에서는 모두가 휴닝카이 친구임 | 휴닝카이 친구들도 첨벙첨벙 🌊 특별편 EP.1"
+    },
+    "date": "2026-12-09",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "juyeon"
+    ],
+    "types": [
+      "tv"
+    ],
+    "thumbnail": "assets/events/2026-12-09-everyone-in-this-village-is-huening-kai-s-friend.jpg",
+    "location": "TOMORROW X TOGETHER OFFICIAL Youtube",
+    "description": {
+      "en": "[🎥]  Everyone in This Village Is Huening Kai’s Friend | Even Huening Kai’s Friends Are Splashing Around 🌊 Special Episode EP.1",
+      "ko": "[🎥]  이 마을에서는 모두가 휴닝카이 친구임 | 휴닝카이 친구들도 첨벙첨벙 🌊 특별편 EP.1"
+    },
+    "link": "https://www.youtube.com/watch?v=xTJz0067DhM"
   }
 ];
