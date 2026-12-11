@@ -3878,5 +3878,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "[🎥] KBS 영화가 좋다 <러브 와이파이 궁>"
     },
     "link": "https://x.com/tbzarchivemedia/status/2124106632741142689"
+  },
+  {
+    "id": "2026-11-28-sbs-access-movie-world-wifi-love-in-the-palace",
+    "title": {
+      "en": "[🎥] SBS Access! Movie World <Wifi Love in the Palace>",
+      "ko": "[🎥] SBS 접속! 무비월드 <러브 와이파이 궁>"
+    },
+    "date": "2026-11-28",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "younghoon"
+    ],
+    "types": [
+      "tv"
+    ],
+    "thumbnail": "assets/events/2026-11-28-sbs-access-movie-world-wifi-love-in-the-palace.png",
+    "location": "SBS",
+    "description": {
+      "en": "[🎥] SBS Access! Movie World <Wifi Love in the Palace>",
+      "ko": "[🎥] SBS 접속! 무비월드 <러브 와이파이 궁>"
+    },
+    "link": "https://x.com/tbzarchivemedia/status/2126649487548711376"
   }
 ];
