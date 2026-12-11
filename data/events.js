@@ -3855,5 +3855,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "달리며 함께 추억을 만드는 차장즈의 첫 번째 여정!\n김동준X영훈과 함께한 인천 러닝 여행 START🏃‍♂️💨\n\n[런 투게더] 12월 4일 (금) 독점 공개!\nJUST DIVE Wavve!🌊"
     },
     "link": "https://x.com/wavve_official/status/2128308245584367796"
+  },
+  {
+    "id": "2026-11-21-kbs-i-love-movie-wifi-love-in-the-palace",
+    "title": {
+      "en": "[🎥] KBS I Love Movie <Wifi Love in the Palace>",
+      "ko": "[🎥] KBS 영화가 좋다 <러브 와이파이 궁>"
+    },
+    "date": "2026-11-21",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "younghoon"
+    ],
+    "types": [
+      "tv"
+    ],
+    "thumbnail": "assets/events/2026-11-21-kbs-i-love-movie-wifi-love-in-the-palace.png",
+    "location": "KBS",
+    "description": {
+      "en": "[🎥] KBS I Love Movie <Wifi Love in the Palace>",
+      "ko": "[🎥] KBS 영화가 좋다 <러브 와이파이 궁>"
+    },
+    "link": "https://x.com/tbzarchivemedia/status/2124106632741142689"
   }
 ];
