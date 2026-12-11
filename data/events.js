@@ -3832,5 +3832,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "[🎥] 더보이즈 아돌라 모음.zip🔥"
     },
     "link": "https://www.youtube.com/watch?v=GToUybmZX1E"
+  },
+  {
+    "id": "2026-12-04-run-together-ep-1",
+    "title": {
+      "en": "[🎥] Run Together EP.1",
+      "ko": "[🎥] 런 투게더 EP.1"
+    },
+    "date": "2026-12-04",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "younghoon"
+    ],
+    "types": [
+      "tv"
+    ],
+    "thumbnail": "assets/events/2026-12-04-run-together-ep-1.jpg",
+    "location": "Wavve (웨이브)",
+    "description": {
+      "en": "The first journey of the ChaJangz, running together and making memories along the way!\nAn Incheon running trip with Kim Dongjun X Younghoon STARTS NOW 🏃‍♂️💨\n\n[RUN TOGETHER] Exclusively released on December 4 (Fri)!\nJUST DIVE Wavve! 🌊",
+      "ko": "달리며 함께 추억을 만드는 차장즈의 첫 번째 여정!\n김동준X영훈과 함께한 인천 러닝 여행 START🏃‍♂️💨\n\n[런 투게더] 12월 4일 (금) 독점 공개!\nJUST DIVE Wavve!🌊"
+    },
+    "link": "https://x.com/wavve_official/status/2128308245584367796"
   }
 ];
