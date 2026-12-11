@@ -3716,5 +3716,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "비의 하루하루가 좋은 꿈으로 가득하기를 바라며 준비한 시간･ﾟ*\n2027 영훈 팬미팅 <NOT GOODBYE, GOOD 밤> 개최!\n\n[공연정보]\n(1) 공연명 : 2027 영훈 팬미팅 <NOT GOODBYE, GOOD 밤>\n(2) 공연일시 : 2027년 1월 16일 (토) 7PM (KST)\n(3) 공연장소 : 블루스퀘어 우리WON뱅킹홀\n(4) 티켓가격 : 전석 99,000원\n(5) 관람등급 :  8세 이상 관람가\n(6) 구매가능매수 : 1인 1매\n(7) 예매처 : NOL (https://nol.yanolja.com/ticket) 단독 판매\n(8) 관람시간 : 약 120 분 (공연 시간은 변동될 수 있습니다.)"
     },
     "link": "http://namooactors.com/bbs/board.php?bo_table=notice&wr_id=185&page=0&sca=&sfl=&stx=&sst=&sod=&spt=0&ckattempt=1"
+  },
+  {
+    "id": "2027-01-06-2027-younghoon-fanmeeting-not-goodbye-good-night",
+    "title": {
+      "en": "2027 YOUNGHOON FANMEETING ＜NOT GOODBYE, GOOD NIGHT＞ in Japan",
+      "ko": "2027 영훈 팬미팅 <NOT GOODBYE, GOOD 밤> 인 재팬"
+    },
+    "date": "2027-01-06",
+    "time": "18:30",
+    "endTime": "",
+    "members": [
+      "younghoon"
+    ],
+    "types": [
+      "fanmeeting"
+    ],
+    "thumbnail": "assets/events/2027-01-06-2027-younghoon-fanmeeting-not-goodbye-good-night.jpg",
+    "location": "Hulic Hall Tokyo",
+    "description": {
+      "en": "A fan meeting where YOUNGHOON will spend the New Year together with THE B\n\nThe ＜NOT GOODBYE, GOOD NIGHT IN JAPAN> has officially been announced!\n\nThis fan meeting was planned with the hope of looking back on the precious memories YOUNGHOON and THE B have made together and creating new memories that will continue to support them both in the future.\n\nEven while they're apart, YOUNGHOON hopes that every day of THE B will be filled with beautiful dreams and that they will be able to meet each other in those dreams.\n\nHis warm message is at the heart of this fan meeting.\n\nLet's kick off a wonderful 2027 together with YOUNGHOON! ♪\n\n[DATE & TIME]\nWednesday, January 6, 2027\nDoors Open: 5:45 PM / Show Starts: 6:30 PM\n\n[TICKET PRICES]\n■ Reserved Seating: ¥14,800 (tax included) + ¥600 drink fee payable upon entry\n\n■ Wheelchair Seating: ¥14,800 (tax included) + ¥600 drink fee payable upon entry\n- If you wish to use the wheelchair-accessible area, please select the \"Wheelchair Seating\" option when applying for tickets.\n- If you require a companion, including for assistance in the wheelchair-accessible area or sign language interpretation, please apply for two wheelchair seats.\n\n[IMPORTANT INFORMATION]\n※ A maximum of 2 tickets per person may be purchased.\n※ A ticket is required for everyone aged 6 and above. Children under 6 are not permitted to enter.\n※ Audio and video recording equipment (including mobile phones) is strictly prohibited.\n※ Reselling tickets for commercial purposes is prohibited.\n※Additional service fees will apply on top of the ticket price.",
+      "ko": "영훈이 THE B와 함께 새해를 보내는 팬미팅\n\n『2027 YOUNGHOON FANMEETING ＜NOT GOODBYE, GOOD NIGHT＞ IN JAPAN』 개최가 확정되었습니다!\n\n이번 팬미팅은 영훈과 THE B가 함께 쌓아 온 소중한 추억을 되돌아보고,\n\n앞으로도 서로에게 힘이 되어 줄 새로운 추억을 만들어 가고 싶다는 마음에서 기획되었습니다!\n\n서로 떨어져 지내는 동안에도 THE B의 매일이 아름다운 꿈으로 가득하고, 그 꿈속에서 서로 만날 수 있기를 바라는\n\n영훈의 따뜻한 메시지가 담겨 있습니다.\n\n여러분, 꼭 영훈과 함께 즐거운 2027년을 시작해 보세요♪\n\n【일정】\n2027년 1월 6일(수)\n입장 17:45 / 공연 시작 18:30\n\n【티켓 가격】\n■ 전석 지정석: 14,800엔(세금 포함) ※ 입장 시 별도 음료비 600엔 지불 필요\n■ 휠체어석: 14,800엔(세금 포함) ※ 입장 시 별도 음료비 600엔 지불 필요\n\n※ 휠체어 전용 구역 이용을 희망하시는 분은 '휠체어석'을 선택하여 신청해 주시기 바랍니다.\n※ 휠체어 전용 구역 이용을 희망하시는 분이나 수어 통역사와 함께 입장하기를 희망하시는 분 등 동반인이 있는 경우, '휠체어석'을 2매 신청해 주시기 바랍니다.\n※ 1인당 최대 2매까지 신청 가능\n※ 만 6세 이상 티켓 필수. 만 6세 미만은 입장 불가\n※ 녹음 및 녹화 장비(휴대전화) 사용 금지\n※ 영리 목적의 티켓 재판매 금지\n※ 티켓 가격 외 별도의 수수료가 부과됩니다."
+    },
+    "link": "https://worldentertainment.jp/contents/1136496"
   }
 ];
