@@ -3785,5 +3785,29 @@ window.SCHEDULE_EVENTS=[
       "ko": "[🎥]  이 마을에서는 모두가 휴닝카이 친구임 | 휴닝카이 친구들도 첨벙첨벙 🌊 특별편 EP.1"
     },
     "link": "https://www.youtube.com/watch?v=xTJz0067DhM"
+  },
+  {
+    "id": "2026-12-07-show-k-pop-ep-8-kevin-jacob",
+    "title": {
+      "en": "SHOW K-POP EP.8 | KEVIN & JACOB",
+      "ko": "SHOW K-POP EP.8 | KEVIN & JACOB"
+    },
+    "date": "2026-12-07",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "jacob",
+      "kevin"
+    ],
+    "types": [
+      "performance"
+    ],
+    "thumbnail": "assets/events/2026-12-07-show-k-pop-ep-8-kevin-jacob.jpg",
+    "location": "",
+    "description": {
+      "en": "261207 Jacob Bae (제이콥) - gives you hell l SHOW K-POP l EP.8\nhttps://www.youtube.com/watch?v=P5M1kQ0q0M8\n\n261207 Kevin Moon (케빈문) - Manifesto l SHOW K-POP l EP.8\nhttps://www.youtube.com/watch?v=x_xsOVBXtjQ\n\n[캐치캠 4K 가로] Jacob Bae ‘gives you hell’ (제이콥 직캠) l SHOW K-POP l 261207\nhttps://www.youtube.com/watch?v=Nmicwbe8L2A\n\n[캐치캠 4K 가로] Kevin Moon ‘Manifesto’ (케빈문 직캠) l SHOW K-POP l 261207\nhttps://www.youtube.com/watch?v=3o6ISMxJe9s",
+      "ko": "261207 Jacob Bae (제이콥) - gives you hell l SHOW K-POP l EP.8\nhttps://www.youtube.com/watch?v=P5M1kQ0q0M8\n\n261207 Kevin Moon (케빈문) - Manifesto l SHOW K-POP l EP.8\nhttps://www.youtube.com/watch?v=x_xsOVBXtjQ\n\n[캐치캠 4K 가로] Jacob Bae ‘gives you hell’ (제이콥 직캠) l SHOW K-POP l 261207\nhttps://www.youtube.com/watch?v=Nmicwbe8L2A\n\n[캐치캠 4K 가로] Kevin Moon ‘Manifesto’ (케빈문 직캠) l SHOW K-POP l 261207\nhttps://www.youtube.com/watch?v=3o6ISMxJe9s"
+    },
+    "link": ""
   }
 ];
