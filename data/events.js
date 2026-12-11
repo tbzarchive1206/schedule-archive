@@ -3924,5 +3924,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "[🎥] 출발 비디오 여행 <러브 와이파이 궁>"
     },
     "link": "https://x.com/tbzarchivemedia/status/2127343018810191877"
+  },
+  {
+    "id": "2026-12-02-mbc-idol-radio-with-sunwoo-ep-258",
+    "title": {
+      "en": "MBC Idol Radio with SUNWOO | EP 258",
+      "ko": "MBC 아이돌 라디오 선우 | EP 258"
+    },
+    "date": "2026-12-02",
+    "time": "21:00",
+    "endTime": "",
+    "members": [
+      "sunwoo"
+    ],
+    "types": [
+      "radio"
+    ],
+    "thumbnail": "assets/events/2026-12-02-mbc-idol-radio-with-sunwoo-ep-258.jpg",
+    "location": "Youtube",
+    "description": {
+      "en": "MBC Idol Radio with SUNWOO | EP 258",
+      "ko": "MBC 아이돌 라디오 선우 | EP 258"
+    },
+    "link": "https://www.youtube.com/live/ZFlkuycQMvs?si=a7Oau6htVmdYaxDh"
   }
 ];
