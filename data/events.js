@@ -3693,5 +3693,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "러브 와이파이 궁 프리미어 무대인사"
     },
     "link": "https://x.com/studio_dhl/status/2125816824704950601"
+  },
+  {
+    "id": "2027-01-16-2027-younghoon-fanmeeting-not-goodbye-good",
+    "title": {
+      "en": "2027 Younghoon Fanmeeting <NOT GOODBYE, GOOD 밤>",
+      "ko": "2027 영훈 팬미팅 <NOT GOODBYE, GOOD 밤>"
+    },
+    "date": "2027-01-16",
+    "time": "19:00",
+    "endTime": "",
+    "members": [
+      "younghoon"
+    ],
+    "types": [
+      "fanmeeting"
+    ],
+    "thumbnail": "assets/events/2027-01-16-2027-younghoon-fanmeeting-not-goodbye-good.jpg",
+    "location": "블루스퀘어 우리WON뱅킹홀",
+    "description": {
+      "en": "Hoping that every day of B has been filled with beautiful dreams, we've prepared something special for you･ﾟ\\*\n\nThe 2027 Younghoon Fanmeeting <NOT GOODBYE, GOOD 밤> is coming!\n\n[EVENT INFORMATION]\n\n(1) Event: 2027 YOUNGHOON FAN MEETING \n(2) Date & Time: January 16, 2027 (Saturday) at 7 PM (KST)\n(3) Venue: Blue Square Woori WON Banking Hall\n(4) Ticket Price: KRW 99,000 (all seats)\n(5) Age Restriction: Ages 8 and above\n(6) Ticket Limit: 1 ticket per person\n(7) Ticketing Platform: Exclusively available through NOL (https://nol.yanolja.com/ticket)\n(8) Duration: Approximately 120 minutes (subject to change)",
+      "ko": "비의 하루하루가 좋은 꿈으로 가득하기를 바라며 준비한 시간･ﾟ*\n2027 영훈 팬미팅 <NOT GOODBYE, GOOD 밤> 개최!\n\n[공연정보]\n(1) 공연명 : 2027 영훈 팬미팅 <NOT GOODBYE, GOOD 밤>\n(2) 공연일시 : 2027년 1월 16일 (토) 7PM (KST)\n(3) 공연장소 : 블루스퀘어 우리WON뱅킹홀\n(4) 티켓가격 : 전석 99,000원\n(5) 관람등급 :  8세 이상 관람가\n(6) 구매가능매수 : 1인 1매\n(7) 예매처 : NOL (https://nol.yanolja.com/ticket) 단독 판매\n(8) 관람시간 : 약 120 분 (공연 시간은 변동될 수 있습니다.)"
+    },
+    "link": "http://namooactors.com/bbs/board.php?bo_table=notice&wr_id=185&page=0&sca=&sfl=&stx=&sst=&sod=&spt=0&ckattempt=1"
   }
 ];
