@@ -3901,5 +3901,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "[🎥] SBS 접속! 무비월드 <러브 와이파이 궁>"
     },
     "link": "https://x.com/tbzarchivemedia/status/2126649487548711376"
+  },
+  {
+    "id": "2026-11-29-movie-trip-wifi-love-in-the-palace",
+    "title": {
+      "en": "[🎥] Movie Trip <Wifi Love in the Palace>",
+      "ko": "[🎥] 출발 비디오 여행 <러브 와이파이 궁>"
+    },
+    "date": "2026-11-29",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "younghoon"
+    ],
+    "types": [
+      "tv"
+    ],
+    "thumbnail": "assets/events/2026-11-29-movie-trip-wifi-love-in-the-palace.png",
+    "location": "MBC",
+    "description": {
+      "en": "[🎥] Movie Trip <Wifi Love in the Palace>",
+      "ko": "[🎥] 출발 비디오 여행 <러브 와이파이 궁>"
+    },
+    "link": "https://x.com/tbzarchivemedia/status/2127343018810191877"
   }
 ];
