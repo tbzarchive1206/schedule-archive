@@ -3739,5 +3739,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "영훈이 THE B와 함께 새해를 보내는 팬미팅\n\n『2027 YOUNGHOON FANMEETING ＜NOT GOODBYE, GOOD NIGHT＞ IN JAPAN』 개최가 확정되었습니다!\n\n이번 팬미팅은 영훈과 THE B가 함께 쌓아 온 소중한 추억을 되돌아보고,\n\n앞으로도 서로에게 힘이 되어 줄 새로운 추억을 만들어 가고 싶다는 마음에서 기획되었습니다!\n\n서로 떨어져 지내는 동안에도 THE B의 매일이 아름다운 꿈으로 가득하고, 그 꿈속에서 서로 만날 수 있기를 바라는\n\n영훈의 따뜻한 메시지가 담겨 있습니다.\n\n여러분, 꼭 영훈과 함께 즐거운 2027년을 시작해 보세요♪\n\n【일정】\n2027년 1월 6일(수)\n입장 17:45 / 공연 시작 18:30\n\n【티켓 가격】\n■ 전석 지정석: 14,800엔(세금 포함) ※ 입장 시 별도 음료비 600엔 지불 필요\n■ 휠체어석: 14,800엔(세금 포함) ※ 입장 시 별도 음료비 600엔 지불 필요\n\n※ 휠체어 전용 구역 이용을 희망하시는 분은 '휠체어석'을 선택하여 신청해 주시기 바랍니다.\n※ 휠체어 전용 구역 이용을 희망하시는 분이나 수어 통역사와 함께 입장하기를 희망하시는 분 등 동반인이 있는 경우, '휠체어석'을 2매 신청해 주시기 바랍니다.\n※ 1인당 최대 2매까지 신청 가능\n※ 만 6세 이상 티켓 필수. 만 6세 미만은 입장 불가\n※ 녹음 및 녹화 장비(휴대전화) 사용 금지\n※ 영리 목적의 티켓 재판매 금지\n※ 티켓 가격 외 별도의 수수료가 부과됩니다."
     },
     "link": "https://worldentertainment.jp/contents/1136496"
+  },
+  {
+    "id": "2026-12-11-everyone-just-calm-down-feat-dongjun-younghoon-l",
+    "title": {
+      "en": "[🎥] Everyone, just calm down (feat. Dongjun, Younghoon, Luda)",
+      "ko": "[🎥] 얘들아 일단 진정해봐 (feat. 동준, 영훈, 루다)"
+    },
+    "date": "2026-12-11",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "younghoon"
+    ],
+    "types": [
+      "tv"
+    ],
+    "thumbnail": "assets/events/2026-12-11-everyone-just-calm-down-feat-dongjun-younghoon-l.jpg",
+    "location": "이창섭&저창섭 | Youtube",
+    "description": {
+      "en": "What is it this time~!?\n\nI can't trust anyone anymore..",
+      "ko": "[🎥] 얘들아 일단 진정해봐 (feat. 동준, 영훈, 루다)"
+    },
+    "link": "https://www.youtube.com/watch?v=XhsXX2UGoIk"
   }
 ];
