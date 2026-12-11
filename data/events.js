@@ -3809,5 +3809,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "261207 Jacob Bae (제이콥) - gives you hell l SHOW K-POP l EP.8\nhttps://www.youtube.com/watch?v=P5M1kQ0q0M8\n\n261207 Kevin Moon (케빈문) - Manifesto l SHOW K-POP l EP.8\nhttps://www.youtube.com/watch?v=x_xsOVBXtjQ\n\n[캐치캠 4K 가로] Jacob Bae ‘gives you hell’ (제이콥 직캠) l SHOW K-POP l 261207\nhttps://www.youtube.com/watch?v=Nmicwbe8L2A\n\n[캐치캠 4K 가로] Kevin Moon ‘Manifesto’ (케빈문 직캠) l SHOW K-POP l 261207\nhttps://www.youtube.com/watch?v=3o6ISMxJe9s"
     },
     "link": ""
+  },
+  {
+    "id": "2026-12-09-the-boyz-s-idol-radio-compilation-zip",
+    "title": {
+      "en": "[🎥] THE BOYZ’s IDOL RADIO Compilation.zip 🔥",
+      "ko": "[🎥] 더보이즈 아돌라 모음.zip🔥"
+    },
+    "date": "2026-12-09",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "the-boyz"
+    ],
+    "types": [
+      "tv"
+    ],
+    "thumbnail": "assets/events/2026-12-09-the-boyz-s-idol-radio-compilation-zip.jpg",
+    "location": "아이돌 라디오 유니버스 @ Youtube",
+    "description": {
+      "en": "[🎥] THE BOYZ’s IDOL RADIO Compilation.zip 🔥",
+      "ko": "[🎥] 더보이즈 아돌라 모음.zip🔥"
+    },
+    "link": "https://www.youtube.com/watch?v=GToUybmZX1E"
   }
 ];
