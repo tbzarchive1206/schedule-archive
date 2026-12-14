@@ -3947,5 +3947,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "MBC 아이돌 라디오 선우 | EP 258"
     },
     "link": "https://www.youtube.com/live/ZFlkuycQMvs?si=a7Oau6htVmdYaxDh"
+  },
+  {
+    "id": "2026-12-14-show-k-pop-ep-9-jacob-hold-me-special-stage",
+    "title": {
+      "en": "SHOW K-POP EP.9 | JACOB Hold Me (안아줘요) Special Stage",
+      "ko": "SHOW K-POP EP.9 | JACOB Hold Me (안아줘요) Special Stage"
+    },
+    "date": "2026-12-14",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "jacob"
+    ],
+    "types": [
+      "performance"
+    ],
+    "thumbnail": "assets/events/2026-12-14-show-k-pop-ep-9-jacob-hold-me-special-stage.jpg",
+    "location": "SHOW K-POP (쇼케이팝)",
+    "description": {
+      "en": "SHOW K-POP EP.9 | JACOB Hold Me (안아줘요) Special Stage",
+      "ko": "SHOW K-POP EP.9 | JACOB Hold Me (안아줘요) Special Stage"
+    },
+    "link": "https://www.youtube.com/watch?v=ZE2wImllt70"
   }
 ];
