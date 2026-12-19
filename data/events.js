@@ -3970,5 +3970,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "SHOW K-POP EP.9 | JACOB Hold Me (안아줘요) Special Stage"
     },
     "link": "https://www.youtube.com/watch?v=ZE2wImllt70"
+  },
+  {
+    "id": "2027-01-23-2027-ji-chang-min-qingdao-fanmeeting-ready-set-q",
+    "title": {
+      "en": "2027 JI CHANG MIN QINGDAO FANMEETING [READY, SET, Q]",
+      "ko": "2027 JI CHANG MIN QINGDAO FANMEETING [READY, SET, Q]"
+    },
+    "date": "2027-01-23",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "q"
+    ],
+    "types": [
+      "fanmeeting"
+    ],
+    "thumbnail": "assets/events/2027-01-23-2027-ji-chang-min-qingdao-fanmeeting-ready-set-q.jpg",
+    "location": "QINGDAO",
+    "description": {
+      "en": "2027 JI CHANG MIN QINGDAO FANMEETING [READY, SET, Q]",
+      "ko": "2027 JI CHANG MIN QINGDAO FANMEETING [READY, SET, Q]\n\n지창민과 함께 만들어갈 새로운 여정의 시작 🩵\n\n- 공연 일정 및 장소\n🗓️ 일시 : 2027.01.23.SAT\n📍 장소 : 칭다오 (비공개 장소)\n\n* 티켓 예매 관련 상세 안내사항은 추후 공식 공지를 통해 안내드릴 예정입니다."
+    },
+    "link": "https://www.instagram.com/p/Dg6qfi4AD5B/"
   }
 ];
