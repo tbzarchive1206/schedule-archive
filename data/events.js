@@ -4016,5 +4016,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "에릭 생일"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-09-2027-younghoon-fanmeeting-not-goodbye-good-night",
+    "title": {
+      "en": "2027 YOUNGHOON FANMEETING ＜NOT GOODBYE, GOOD NIGHT＞ China",
+      "ko": "2027 영훈 팬미팅 <NOT GOODBYE, GOOD 밤> 중국"
+    },
+    "date": "2027-01-09",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "younghoon"
+    ],
+    "types": [
+      "fanmeeting"
+    ],
+    "thumbnail": "assets/events/2027-01-09-2027-younghoon-fanmeeting-not-goodbye-good-night.jpg",
+    "location": "China",
+    "description": {
+      "en": "2027 YOUNGHOON FANMEETING ＜NOT GOODBYE, GOOD NIGHT＞ China",
+      "ko": "2027 영훈 팬미팅 <NOT GOODBYE, GOOD 밤> 중국"
+    },
+    "link": ""
   }
 ];
