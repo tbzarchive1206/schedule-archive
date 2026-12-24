@@ -4039,5 +4039,29 @@ window.SCHEDULE_EVENTS=[
       "ko": "2027 영훈 팬미팅 <NOT GOODBYE, GOOD 밤> 중국"
     },
     "link": ""
+  },
+  {
+    "id": "2026-12-31-mbc-idol-radio-2027-countdown",
+    "title": {
+      "en": "MBC Idol Radio 2027 Countdown",
+      "ko": "MBC 아이돌 라디오 2027 카운트다운"
+    },
+    "date": "2026-12-31",
+    "time": "22:00",
+    "endTime": "",
+    "members": [
+      "sunwoo",
+      "eric"
+    ],
+    "types": [
+      "radio"
+    ],
+    "thumbnail": "assets/events/2026-12-31-mbc-idol-radio-2027-countdown.jpg",
+    "location": "MBC Idol Radio",
+    "description": {
+      "en": "✨아이돌라디오 2027 카운트다운✨\n일시 : 12/31(목) 22시~25시, 3시간 생방송\n(⭕가든스튜디오 공개)\n\n디제이 : THE BOYZ 선우, 에릭\n게스트 : 파우(동연&현빈), 휘브 (김준민&이정), 튜넥스 (동규&인후)\nㄴ게스트는 23시부터 출연 예정입니다.",
+      "ko": "✨아이돌라디오 2027 카운트다운✨\n일시 : 12/31(목) 22시~25시, 3시간 생방송\n(⭕가든스튜디오 공개)\n\n디제이 : THE BOYZ 선우, 에릭\n게스트 : 파우(동연&현빈), 휘브 (김준민&이정), 튜넥스 (동규&인후)\nㄴ게스트는 23시부터 출연 예정입니다."
+    },
+    "link": "https://x.com/idolradiokorea/status/2135963953360748695"
   }
 ];
