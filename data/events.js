@@ -4086,5 +4086,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "연말을 함께 보내요~ ❣️🤙🏻\n12/30 19:30 🩵 우리 함께 2026년 가장 행복했던 순간들을 나눠요!"
     },
     "link": "https://www.rednote.com/discovery/item/6b2b9bb7000000001903b0c6?xsec_token=AB5fR4re2-SRkjnLMAh8ms8yb4ivtgPEjXlnUgwh-iVSc%3D"
+  },
+  {
+    "id": "2026-11-29-eric-xiaohongshu-live",
+    "title": {
+      "en": "ERIC Xiaohongshu Live",
+      "ko": "에릭 샤오홍슈 라이브"
+    },
+    "date": "2026-11-29",
+    "time": "00:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2026-11-29-eric-xiaohongshu-live.jpg",
+    "location": "Xiaohongshu",
+    "description": {
+      "en": "Whispering secrets with THE B in China 👂🌙\n\nWhat day is the weekend? Ah… it's the day I get to meet THE B!\n\nNight owls, gather around! 👀\n11/29 00:00 – I've got some secrets to share with THE B~ 🤫\n\nDon't forget to be on time! Don't be late, okay? 😉",
+      "ko": "중국에서 THE B와 나누는 비밀 이야기 👂🌙\n\n주말이 무슨 날이냐고요? 아… THE B를 만나는 날이죠!\n\n올빼미족들 모여라! 👀\n11/29 00:00 THE B에게 들려줄 비밀 이야기가 있어요~ 🤫\n\n시간 맞춰 오는 거 잊지 마세요! 늦으면 안 돼요😉"
+    },
+    "link": "https://www.rednote.com/discovery/item/6b097f7c00000000140125af?xsec_token=ABhaSfWa473-zkYRM736gaaqbH-AcIS3Nm-lW7m_hVzkQ%3D"
   }
 ];
