@@ -4109,5 +4109,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "중국에서 THE B와 나누는 비밀 이야기 👂🌙\n\n주말이 무슨 날이냐고요? 아… THE B를 만나는 날이죠!\n\n올빼미족들 모여라! 👀\n11/29 00:00 THE B에게 들려줄 비밀 이야기가 있어요~ 🤫\n\n시간 맞춰 오는 거 잊지 마세요! 늦으면 안 돼요😉"
     },
     "link": "https://www.rednote.com/discovery/item/6b097f7c00000000140125af?xsec_token=ABhaSfWa473-zkYRM736gaaqbH-AcIS3Nm-lW7m_hVzkQ%3D"
+  },
+  {
+    "id": "2026-11-08-eric-xiaohongshu-live",
+    "title": {
+      "en": "ERIC Xiaohongshu Live",
+      "ko": "에릭 샤오홍슈 라이"
+    },
+    "date": "2026-11-08",
+    "time": "20:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2026-11-08-eric-xiaohongshu-live.jpg",
+    "location": "Xiaohongshu",
+    "description": {
+      "en": "Replying to THE B: It's an exclusive practice room live with #Son Youngjae! 🌷\nJust having an exclusive live with ERIC was enough to make November such a happy month~!\n\n🕔 November 8, 8:00 PM (Beijing Time)\nSee you in the practice room with @Son Youngjae ERIC! ❤️",
+      "ko": "THE B 여러분께 답합니다. 바로 #꽃미남손영재의 단독 연습실 라이브입니다! 🌷\nERIC의 단독 라이브 하나만으로도 이렇게 행복한 11월이 완성됐어요~!\n\n🕔 11월 8일 오후 8시 (중국 시간)\n@손영재 ERIC과 함께 연습실에서 만나요~! ❤️"
+    },
+    "link": "https://www.rednote.com/discovery/item/6ae835af00000000190373d5?xsec_token=AB2E_w7dYhaGcluuUN0K1xr2VWEmHNzlnIfN_VLwTQiqM%3D"
   }
 ];
