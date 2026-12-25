@@ -4063,5 +4063,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "✨아이돌라디오 2027 카운트다운✨\n일시 : 12/31(목) 22시~25시, 3시간 생방송\n(⭕가든스튜디오 공개)\n\n디제이 : THE BOYZ 선우, 에릭\n게스트 : 파우(동연&현빈), 휘브 (김준민&이정), 튜넥스 (동규&인후)\nㄴ게스트는 23시부터 출연 예정입니다."
     },
     "link": "https://x.com/idolradiokorea/status/2135963953360748695"
+  },
+  {
+    "id": "2026-12-30-eric-xiaohongshu-live",
+    "title": {
+      "en": "ERIC Xiaohongshu Live",
+      "ko": "에릭 샤오홍슈 라이브"
+    },
+    "date": "2026-12-30",
+    "time": "19:30",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2026-12-30-eric-xiaohongshu-live.jpg",
+    "location": "Xiaohongshu",
+    "description": {
+      "en": "Let's spend the end of the year together~ ❣️🤙🏻\n12/30 19:30 🩵 Let's share the happiest moments of 2026 together!",
+      "ko": "연말을 함께 보내요~ ❣️🤙🏻\n12/30 19:30 🩵 우리 함께 2026년 가장 행복했던 순간들을 나눠요!"
+    },
+    "link": "https://www.rednote.com/discovery/item/6b2b9bb7000000001903b0c6?xsec_token=AB5fR4re2-SRkjnLMAh8ms8yb4ivtgPEjXlnUgwh-iVSc%3D"
   }
 ];
