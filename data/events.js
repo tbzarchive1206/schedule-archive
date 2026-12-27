@@ -4132,5 +4132,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "THE B 여러분께 답합니다. 바로 #꽃미남손영재의 단독 연습실 라이브입니다! 🌷\nERIC의 단독 라이브 하나만으로도 이렇게 행복한 11월이 완성됐어요~!\n\n🕔 11월 8일 오후 8시 (중국 시간)\n@손영재 ERIC과 함께 연습실에서 만나요~! ❤️"
     },
     "link": "https://www.rednote.com/discovery/item/6ae835af00000000190373d5?xsec_token=AB2E_w7dYhaGcluuUN0K1xr2VWEmHNzlnIfN_VLwTQiqM%3D"
+  },
+  {
+    "id": "2027-01-21-eric-1st-ep-the-energy-part-1-release",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Release",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Release"
+    },
+    "date": "2027-01-21",
+    "time": "18:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "album"
+    ],
+    "thumbnail": "assets/events/2027-01-21-eric-1st-ep-the-energy-part-1-release.jpg",
+    "location": "",
+    "description": {
+      "en": "Hello, this is GRID Entertainment.\n \nERIC 1st EP [THE ENERGY PART.1] will be released on January 21, 2027.\n \nAfter showcasing his versatility on stage as a group member, ERIC is now stepping into the spotlight as a solo artist. [THE ENERGY PART.1] captures the musical tastes and emotions he has developed over time, turning the stories he wants to tell into a sound and energy that is uniquely his.",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Release"
+    },
+    "link": "https://x.com/ericisenergy/status/2137201996205855148"
   }
 ];
