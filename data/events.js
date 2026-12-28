@@ -4201,5 +4201,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "THE BOYZ Special Single [Gravity] 발매"
     },
     "link": "https://www.youtube.com/watch?v=jsEz0LL1Myo"
+  },
+  {
+    "id": "2026-12-14-mbc-idol-radio-with-lightsum-ep-260",
+    "title": {
+      "en": "MBC Idol Radio with LIGHTSUM | EP 260",
+      "ko": "MBC 아이돌 라디오 라잇썸 | EP 260"
+    },
+    "date": "2026-12-14",
+    "time": "21:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "radio"
+    ],
+    "thumbnail": "assets/events/2026-12-14-mbc-idol-radio-with-lightsum-ep-260.jpg",
+    "location": "",
+    "description": {
+      "en": "MBC Idol Radio with LIGHTSUM | EP 260",
+      "ko": "MBC 아이돌 라디오 라잇썸 | EP 260"
+    },
+    "link": "https://t.co/hPYj1MnJlz"
   }
 ];
