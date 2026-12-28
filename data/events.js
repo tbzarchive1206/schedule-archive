@@ -4224,5 +4224,29 @@ window.SCHEDULE_EVENTS=[
       "ko": "MBC 아이돌 라디오 라잇썸 | EP 260"
     },
     "link": "https://t.co/hPYj1MnJlz"
+  },
+  {
+    "id": "2027-01-22-eric-1st-ep-the-energy-part-1-withmuu-fansign-vi",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] WITHMUU Fansign & Videocall",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] 오프라인 팬사인회 (위드뮤)"
+    },
+    "date": "2027-01-22",
+    "time": "20:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "fansign",
+      "videocall"
+    ],
+    "thumbnail": "assets/events/2027-01-22-eric-1st-ep-the-energy-part-1-withmuu-fansign-vi.jpg",
+    "location": "",
+    "description": {
+      "en": "<ERIC 1st EP [THE ENERGY PART.1] Offline Fan Signing Event>\n\nEvent Date & Time: January 22, 2027 (Friday), 8:00 PM (KST)\nEvent Location: Seoul, South Korea (individual details will be provided to the winners at a later date)\nPurchase Link: WITHMUU\n\nEntry Period: December 28, 2026 (Monday), 5:00 PM – December 30, 2026 (Wednesday), 11:59 PM (KST)\nHow to Enter: 30 winners will be selected via lottery from among those who purchase ERIC 1st EP [THE ENERGY PART.1] (ENERGY BOOK ver.).\n\n<ERIC 1st EP [THE ENERGY PART.1] Video Call Fan Signing Event>\n\nEvent Date & Time: January 22, 2027 (Friday), following the conclusion of the offline fan signing event\nPurchase Link: WITHMUU\n\nEntry Period: December 28, 2026 (Monday), 5:00 PM – December 30, 2026 (Wednesday), 11:59 PM (KST)\nHow to Enter: 15 winners will be selected via lottery from among those who purchase ERIC 1st EP [THE ENERGY PART.1] (ENERGY BOOK ver.).\n\nInquiries: WITHMUU website > Customer Service\nWinner Announcement: From December 31, 2026 (Thursday), 3:00 PM (KST), via the WITHMUU Winner Announcement board and individual notifications to the winners.\n\n[IMPORTANT INFORMATION]\n\nOnly selected winners will be allowed to enter the event. Please note that those who are not selected will not be permitted to enter or participate.\n\nThe video call fan signing event will be conducted via the KakaoTalk or WeChat mobile app. Participants will receive an online message notifying them when the event is about to begin.\n\nBefore connecting with the artist, event staff will verify each participant's identity. Please have your ID ready in advance.\n\nDepending on circumstances on the day, the event schedule may be subject to change or cancellation. Any changes will be announced through ERIC's Weverse announcements and official X account.\n\n[PRECAUTIONS]\n\nPlease make sure to bring a valid form of identification for identity verification when attending the event.\n\n※ What forms of identification are accepted?\n\nSouth Korean nationals: Resident Registration Card, Driver's License, Passport, Youth ID Card (issued by a local community service center), or mobile ID (issued through Government24, the Ministry of the Interior and Safety & National Police Agency, or PASS).\n\nNon-South Korean nationals: Passport or Alien Registration Card.\n\nAll forms of identification must be valid and not expired.\n\nDuring identity verification, the name, photograph, and date of birth on your ID will be checked. If these details do not match the information provided in your entry, your participation may be restricted.\n\nOnly the selected winner may participate (one person per winning entry). Winners may not transfer or sell their winning spot to another person. (Anyone found doing so will be denied participation.)\n\nAny improper transactions involving winning entries, including transfers or sales, or attempts to do so, may result in restrictions on participation in future ERIC-related events to ensure fair event management.\n\nFurther details regarding the event, beyond the information provided in this announcement, can be found in the relevant event notice on the retailer's website. To ensure smooth event proceedings, please carefully read all detailed instructions on the purchase page before participating. Please note that we may be unable to assist with any disadvantages resulting from failure to familiarize yourself with the event guidelines.\n\nFor any inquiries not covered in this announcement, please contact the respective retailer directly.",
+      "ko": "<ERIC 1st EP [THE ENERGY PART.1] 오프라인 팬사인회>\n \n이벤트 일시: 2027년 1월 22일(금) 20:00 (KST)\n이벤트 장소: 대한민국 서울, 추후 당첨자 개별 안내\n판매 링크: 위드뮤\n \n응모 기간: 2026년 12월 28일(월) 17:00 ~ 2026년 12월 30일(수) 23:59 (KST)\n진행 방법: ERIC 1st EP [THE ENERGY PART.1] (ENERGY BOOK ver.)을 구매하신 분 중 추첨 30명\n \n<ERIC 1st EP [THE ENERGY PART.1] 영상통화 팬사인회>\n \n이벤트 일시: 2027년 1월 22일(금) 오프라인 팬사인회 종료 후\n판매 링크: 위드뮤\n \n응모 기간: 2026년 12월 28일(월) 17:00 ~ 2026년 12월 30일(수) 23:59 (KST)\n진행 방법: ERIC 1st EP [THE ENERGY PART.1] (ENERGY BOOK ver.)을 구매하신 분 중 추첨 15명\n \n문의: 위드뮤 홈페이지 > 고객센터\n당첨자 발표: 2026년 12월 31일(목) 15:00 (KST) 이후, 위드뮤 당첨자발표 게시판 및 당첨자 개별 안내\n \n[안내사항]\n- 본 이벤트 입장은 당첨자에 한하여 가능합니다. 당첨되지 않은 분은 입장 및 이벤트 참여가 불가하오니, 이 점 참고 부탁드립니다.\n- 영상통화 팬사인회는 카카오톡 또는 위챗 모바일 앱을 이용해 진행됩니다. 영상통화가 진행되기 전 온라인 메시지를 통해 이벤트 시작 안내를 드릴 예정입니다.\n- 아티스트와 연결 전 본인 확인을 위해 운영 담당자의 신분증 확인 절차가 있으니 신분증을 미리 준비해 주시기 바랍니다.\n- 당일 상황에 따라 이벤트 진행 시간이 변동 또는 취소될 수 있으며, 변경 시 ERIC 위버스 공지 및 오피셜 X로 안내드리겠습니다.\n \n[주의사항]\n1. 이벤트 참여 시 본인 확인을 위한 신분증을 반드시 지참하시기 바랍니다.\n※ 본인 확인이 가능한 신분증이란?\n- 대한민국 국적: 주민등록증, 운전면허증, 여권, 청소년증(주민센터 발급), 모바일 신분증(정부24, 행정안전부&경찰청, PASS 발급)\n- 대한민국 국적 외: 여권, 외국인 등록증\n* 모든 신분증은 유효기간이 만료되지 않은 신분증만 유효한 것으로 인정합니다.\n2. 당첨자 본인 확인 시 신분증의 성명/사진/생년월일이 필요하며, 응모내용과 불일치할 경우 참여가 제한됩니다.\n3. 당첨자는 본인(1인 1매)만 참여 가능하며, 타인에게 양도/매매는 불가합니다. (적발 시 참여 불가)\n4. 당첨 내역의 양도, 판매 등 부적절한 거래 또는 관련 시도가 확인될 경우, 공정한 이벤트 운영을 위해 향후 ERIC 관련 이벤트 참여가 제한될 수 있으니 유의 부탁드립니다.\n5. 본 공지사항에 기재된 내용 외 이벤트 관련 자세한 내용은 판매처의 해당 이벤트 공지사항에서 확인 가능합니다. 원활한 이벤트 진행을 위해 구매 페이지 내 상세 안내사항을 사전에 꼭 확인하신 후 참여해 주시기 바랍니다. 공지 내용 미숙지로 인해 발생할 수 있는 불이익에 대해서는 도움을 드리기 어려우니 유의 부탁드립니다.\n6. 본 공지사항 외 궁금하신 점은 각 판매처로 문의해주시기 바랍니다.\n \n감사합니다."
+    },
+    "link": "https://weverse.io/eric/notice/42149"
   }
 ];
