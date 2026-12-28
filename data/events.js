@@ -4178,5 +4178,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "PRAMY New Ambassador | JUYEON"
     },
     "link": "https://www.instagram.com/p/Dhe6A74hJ5L/"
+  },
+  {
+    "id": "2026-12-28-the-boyz-special-single-gravity-release",
+    "title": {
+      "en": "THE BOYZ Special Single [Gravity] Release",
+      "ko": "THE BOYZ Special Single [Gravity] 발매"
+    },
+    "date": "2026-12-28",
+    "time": "18:00",
+    "endTime": "",
+    "members": [
+      "the-boyz"
+    ],
+    "types": [
+      "album"
+    ],
+    "thumbnail": "assets/events/2026-12-28-the-boyz-special-single-gravity-release.jpg",
+    "location": "",
+    "description": {
+      "en": "THE BOYZ Special Single [Gravity] Release",
+      "ko": "THE BOYZ Special Single [Gravity] 발매"
+    },
+    "link": "https://www.youtube.com/watch?v=jsEz0LL1Myo"
   }
 ];
