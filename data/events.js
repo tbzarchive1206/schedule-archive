@@ -4155,5 +4155,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] Release"
     },
     "link": "https://x.com/ericisenergy/status/2137201996205855148"
+  },
+  {
+    "id": "2027-01-01-pramy-new-ambassador-juyeon",
+    "title": {
+      "en": "PRAMY New Ambassador | JUYEON",
+      "ko": "PRAMY New Ambassador | JUYEON"
+    },
+    "date": "2027-01-01",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "juyeon"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-01-pramy-new-ambassador-juyeon.jpg",
+    "location": "",
+    "description": {
+      "en": "A NEW CHAPTER IS COMING... 🖤🤍❤️\nSomething exciting is on the way!\n\nGet ready for a new surprise from PRAMY as we welcome a special someone to be part of our next chapter.\n\nWho do you think is about to step into the spotlight? 👀\nNEW AMBASSADOR\nComing Soon... Stay Tuned!",
+      "ko": "PRAMY New Ambassador | JUYEON"
+    },
+    "link": "https://www.instagram.com/p/Dhe6A74hJ5L/"
   }
 ];
