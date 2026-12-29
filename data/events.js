@@ -4432,5 +4432,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] Track Poster"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-16-eric-1st-ep-the-energy-part-1-highlight-medley",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Highlight Medley",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Highlight Medley"
+    },
+    "date": "2027-01-16",
+    "time": "00:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-16-eric-1st-ep-the-energy-part-1-highlight-medley.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Highlight Medley",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Highlight Medley"
+    },
+    "link": ""
   }
 ];
