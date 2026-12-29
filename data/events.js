@@ -4386,5 +4386,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] 들으면 에너지가... 생길까요?"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-12-eric-1st-ep-the-energy-part-1-waste-this-weekend",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Waste This Weekend with ERIC Teaser",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Waste This Weekend with ERIC Teaser"
+    },
+    "date": "2027-01-12",
+    "time": "20:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-12-eric-1st-ep-the-energy-part-1-waste-this-weekend.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Waste This Weekend with ERIC Teaser",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Waste This Weekend with ERIC Teaser"
+    },
+    "link": ""
   }
 ];
