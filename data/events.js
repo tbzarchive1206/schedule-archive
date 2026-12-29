@@ -4271,5 +4271,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] Energy Visual #1"
     },
     "link": "https://x.com/ericisenergy/status/2137564240496001168"
+  },
+  {
+    "id": "2027-01-02-eric-1st-ep-the-energy-part-1-energy-visual-2",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Energy Visual #2",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Energy Visual #2"
+    },
+    "date": "2027-01-02",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-02-eric-1st-ep-the-energy-part-1-energy-visual-2.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Energy Visual #2",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Energy Visual #2"
+    },
+    "link": ""
   }
 ];
