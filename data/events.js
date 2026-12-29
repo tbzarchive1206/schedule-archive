@@ -4340,5 +4340,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] Energy Visual #3"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-08-eric-1st-ep-the-energy-part-1-what-s-your-favori",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] What's your favorite ERIC?",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] What's your favorite ERIC?"
+    },
+    "date": "2027-01-08",
+    "time": "20:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-08-eric-1st-ep-the-energy-part-1-what-s-your-favori.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] What's your favorite ERIC?",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] What's your favorite ERIC?"
+    },
+    "link": ""
   }
 ];
