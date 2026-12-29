@@ -4501,5 +4501,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] 'This Pitch' Story Photo"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-19-eric-1st-ep-the-energy-part-1-this-pitch-officia",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] 'This Pitch' Official Teaser",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] 'This Pitch' Official Teaser"
+    },
+    "date": "2027-01-19",
+    "time": "00:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-19-eric-1st-ep-the-energy-part-1-this-pitch-officia.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] 'This Pitch' Official Teaser",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] 'This Pitch' Official Teaser"
+    },
+    "link": ""
   }
 ];
