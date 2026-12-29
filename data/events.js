@@ -4363,5 +4363,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] What's your favorite ERIC?"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-10-eric-1st-ep-the-energy-part-1",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] 들으면 에너지가... 생길까요?",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] 들으면 에너지가... 생길까요?"
+    },
+    "date": "2027-01-10",
+    "time": "20:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-10-eric-1st-ep-the-energy-part-1.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] 들으면 에너지가... 생길까요?",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] 들으면 에너지가... 생길까요?"
+    },
+    "link": ""
   }
 ];
