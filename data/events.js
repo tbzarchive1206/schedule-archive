@@ -4478,5 +4478,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] Documentary: ERIC IS ENERGY"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-18-eric-1st-ep-the-energy-part-1-this-pitch-story-p",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] 'This Pitch' Story Photo",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] 'This Pitch' Story Photo"
+    },
+    "date": "2027-01-18",
+    "time": "00:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-18-eric-1st-ep-the-energy-part-1-this-pitch-story-p.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] 'This Pitch' Story Photo",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] 'This Pitch' Story Photo"
+    },
+    "link": ""
   }
 ];
