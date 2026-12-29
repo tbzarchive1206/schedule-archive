@@ -4294,5 +4294,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] Energy Visual #2"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-04-eric-1st-ep-the-energy-part-1-album-preview",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Album preview",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Album preview"
+    },
+    "date": "2027-01-04",
+    "time": "00:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-04-eric-1st-ep-the-energy-part-1-album-preview.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Album preview",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Album preview"
+    },
+    "link": ""
   }
 ];
