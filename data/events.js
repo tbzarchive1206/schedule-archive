@@ -4324,7 +4324,7 @@ window.SCHEDULE_EVENTS=[
       "en": "ERIC 1st EP [THE ENERGY PART.1] Energy Visual #3",
       "ko": "ERIC 1st EP [THE ENERGY PART.1] Energy Visual #3"
     },
-    "date": "2026-01-06",
+    "date": "2027-01-06",
     "time": "00:00",
     "endTime": "",
     "members": [
