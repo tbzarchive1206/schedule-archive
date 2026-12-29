@@ -4455,5 +4455,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] Highlight Medley"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-17-eric-1st-ep-the-energy-part-1-documentary-eric-i",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Documentary: ERIC IS ENERGY",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Documentary: ERIC IS ENERGY"
+    },
+    "date": "2027-01-17",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-17-eric-1st-ep-the-energy-part-1-documentary-eric-i.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Documentary: ERIC IS ENERGY",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Documentary: ERIC IS ENERGY"
+    },
+    "link": ""
   }
 ];
