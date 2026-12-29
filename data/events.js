@@ -4524,5 +4524,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] 'This Pitch' Official Teaser"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-20-eric-1st-ep-the-energy-part-1-listening-party",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Listening Party",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Listening Party"
+    },
+    "date": "2027-01-20",
+    "time": "20:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-20-eric-1st-ep-the-energy-part-1-listening-party.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Listening Party",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Listening Party"
+    },
+    "link": ""
   }
 ];
