@@ -4409,5 +4409,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] Waste This Weekend with ERIC Teaser"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-14-eric-1st-ep-the-energy-part-1-track-poster",
+    "title": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Track Poster",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Track Poster"
+    },
+    "date": "2027-01-14",
+    "time": "00:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "other"
+    ],
+    "thumbnail": "assets/events/2027-01-14-eric-1st-ep-the-energy-part-1-track-poster.jpg",
+    "location": "",
+    "description": {
+      "en": "ERIC 1st EP [THE ENERGY PART.1] Track Poster",
+      "ko": "ERIC 1st EP [THE ENERGY PART.1] Track Poster"
+    },
+    "link": ""
   }
 ];
