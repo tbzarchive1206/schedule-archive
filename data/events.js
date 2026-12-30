@@ -4067,8 +4067,8 @@ window.SCHEDULE_EVENTS=[
   {
     "id": "2026-12-30-eric-xiaohongshu-live",
     "title": {
-      "en": "ERIC Xiaohongshu Live",
-      "ko": "에릭 샤오홍슈 라이브"
+      "en": "[CANCELLED] ERIC Xiaohongshu Live",
+      "ko": "[취소] 에릭 샤오홍슈 라이브"
     },
     "date": "2026-12-30",
     "time": "19:30",
@@ -4082,7 +4082,7 @@ window.SCHEDULE_EVENTS=[
     "thumbnail": "assets/events/2026-12-30-eric-xiaohongshu-live.jpg",
     "location": "Xiaohongshu",
     "description": {
-      "en": "Let's spend the end of the year together~ ❣️🤙🏻\n12/30 19:30 🩵 Let's share the happiest moments of 2026 together!",
+      "en": "Let's spend the end of the year together~ ❣️🤙🏻\n12/30 19:30 🩵 Let's share the happiest moments of 2026 together!\n\n\n*Cancelled due to Eric's cold/flu",
       "ko": "연말을 함께 보내요~ ❣️🤙🏻\n12/30 19:30 🩵 우리 함께 2026년 가장 행복했던 순간들을 나눠요!"
     },
     "link": "https://www.rednote.com/discovery/item/6b2b9bb7000000001903b0c6?xsec_token=AB5fR4re2-SRkjnLMAh8ms8yb4ivtgPEjXlnUgwh-iVSc%3D"
