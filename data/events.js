@@ -4593,5 +4593,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "2027 SUNWOO 'UNDEFINED' Fanmeeting In Qingdao"
     },
     "link": "https://x.com/Heyi_Studio/status/2138651412020220346"
+  },
+  {
+    "id": "2027-03-18-prince-of-asia-premiere",
+    "title": {
+      "en": "'Prince of Asia' (Принц Азии) Premiere",
+      "ko": "'Prince of Asia' (Принц Азии) 영화 개봉"
+    },
+    "date": "2027-03-18",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "q"
+    ],
+    "types": [
+      "premiere"
+    ],
+    "thumbnail": "assets/events/2027-03-18-prince-of-asia-premiere.jpg",
+    "location": "",
+    "description": {
+      "en": "'Prince of Asia' (Принц Азии) Premiere",
+      "ko": "'Prince of Asia' (Принц Азии) 영화 개봉"
+    },
+    "link": ""
   }
 ];
