@@ -4547,5 +4547,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "ERIC 1st EP [THE ENERGY PART.1] Listening Party"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-01-7-8",
+    "title": {
+      "en": "[🎥] 7전 8기 덥뚜기 올해도 잘 부탁해",
+      "ko": "[🎥] 7전 8기 덥뚜기 올해도 잘 부탁해"
+    },
+    "date": "2027-01-01",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "the-boyz"
+    ],
+    "types": [
+      "tv"
+    ],
+    "thumbnail": "assets/events/2027-01-01-7-8.jpg",
+    "location": "",
+    "description": {
+      "en": "[🎥] 7전 8기 덥뚜기 올해도 잘 부탁해",
+      "ko": "[🎥] 7전 8기 덥뚜기 올해도 잘 부탁해"
+    },
+    "link": "https://www.youtube.com/watch?v=kmQU4f5-QRU&feature=youtu.be"
   }
 ];
