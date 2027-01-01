@@ -4570,5 +4570,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "[🎥] 7전 8기 덥뚜기 올해도 잘 부탁해"
     },
     "link": "https://www.youtube.com/watch?v=kmQU4f5-QRU&feature=youtu.be"
+  },
+  {
+    "id": "2027-01-24-2027-sunwoo-undefined-fanmeeting-in-qingdao",
+    "title": {
+      "en": "2027 SUNWOO 'UNDEFINED' Fanmeeting In Qingdao",
+      "ko": "2027 SUNWOO 'UNDEFINED' Fanmeeting In Qingdao"
+    },
+    "date": "2027-01-24",
+    "time": "",
+    "endTime": "",
+    "members": [
+      "sunwoo"
+    ],
+    "types": [
+      "fanmeeting"
+    ],
+    "thumbnail": "",
+    "location": "",
+    "description": {
+      "en": "2027 SUNWOO 'UNDEFINED' Fanmeeting In Qingdao",
+      "ko": "2027 SUNWOO 'UNDEFINED' Fanmeeting In Qingdao"
+    },
+    "link": "https://x.com/Heyi_Studio/status/2138651412020220346"
   }
 ];
