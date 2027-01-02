@@ -4616,5 +4616,28 @@ window.SCHEDULE_EVENTS=[
       "ko": "'Prince of Asia' (Принц Азии) 영화 개봉"
     },
     "link": ""
+  },
+  {
+    "id": "2027-01-06-mbc-idol-radio-with-eric-ep-263",
+    "title": {
+      "en": "MBC Idol Radio with ERIC | EP. 263",
+      "ko": "MBC 아이돌 라디오 에릭 | EP 263"
+    },
+    "date": "2027-01-06",
+    "time": "21:00",
+    "endTime": "",
+    "members": [
+      "eric"
+    ],
+    "types": [
+      "radio"
+    ],
+    "thumbnail": "assets/events/2027-01-06-mbc-idol-radio-with-eric-ep-263.jpg",
+    "location": "",
+    "description": {
+      "en": "MBC Idol Radio with ERIC | EP. 263",
+      "ko": "MBC 아이돌 라디오 에릭 | EP 263"
+    },
+    "link": "https://x.com/idolradiokorea/status/2139229770630181316"
   }
 ];
